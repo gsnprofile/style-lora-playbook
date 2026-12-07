@@ -3,7 +3,7 @@
 # Style LoRA Playbook
 
 **Train a diffusion model to speak your visual language.**
-A practical method for working 2D artists — concept art, matte painting, illustration.
+A practical method for working 2D artists — concept art, visdev, illustration.
 
 [![Case study on HF](https://img.shields.io/badge/%F0%9F%A4%97%20Case%20study-CH1B3%20LoRA-yellow)](https://huggingface.co/gsnprofile/arch_concepts)
 [![Docs: CC BY 4.0](https://img.shields.io/badge/docs-CC%20BY%204.0-blue)](LICENSE)
