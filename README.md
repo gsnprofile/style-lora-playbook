@@ -2,10 +2,12 @@
 
 # Style LoRA Playbook
 
-**Preserve a visual style. Replicate it faithfully** — a LoRA training method for working 2D artists, demonstrated on a Krea 2 case study.
+**Preserve a visual style. Replicate it faithfully.**
+A practical LoRA training method for working 2D artists — concept art, matte painting, illustration.
 
-[![Trainer](https://img.shields.io/badge/trainer-ostris%2Fai--toolkit-orange)](https://github.com/ostris/ai-toolkit)
 [![Docs: CC BY 4.0](https://img.shields.io/badge/docs-CC%20BY%204.0-blue)](LICENSE)
+[![Trainer](https://img.shields.io/badge/trainer-ostris%2Fai--toolkit-orange)](https://github.com/ostris/ai-toolkit)
+[![Release: method only](https://img.shields.io/badge/release-method%20only%20·%20no%20weights-lightgrey)](#rights--ethics)
 
 English | [Русский](README.ru.md)
 
@@ -17,9 +19,10 @@ English | [Русский](README.ru.md)
 
 ## Who is this for
 
-You are a 2D artist in the industry. You have a coherent body of work — your own
-portfolio or a licensed studio library — and you want a model that produces
-concepts **in that exact visual language**, on demand, under your art direction.
+You are a 2D artist in the industry. A project or a studio has a visual style
+that must stay consistent — across shots, episodes, artists and iterations.
+This guide shows how to capture that style in a LoRA and reproduce it at
+production quality, under your art direction.
 
 No ML background required. Every term is explained in artist language
 ([glossary](docs/glossary.md)), every step is demonstrated on a real project,
@@ -42,41 +45,44 @@ The core idea: **a LoRA is not "prompt magic" — it is a dataset design problem
 
 ## The worked example: CH1B3
 
-Every chapter is demonstrated on a complete, reproducible training run:
+Every chapter is demonstrated on a complete training run — stylized architecture concepts:
 
-- ~1,600 stylized architecture concepts, hand-designed caption vocabulary
+- ~1,600 reference images, hand-designed caption vocabulary
 - Krea 2 Raw + ostris/ai-toolkit, a single RTX 4090 (24 GB)
-- Trigger: `in style of CH1B3` · Weights: [gsnprofile/arch_concepts](https://huggingface.co/gsnprofile/arch_concepts)
+- Trigger: `in style of CH1B3`
+
+**This is a method publication: no weights and no dataset images are distributed.**
+The case study was a personal technical study on third-party reference art —
+see [Rights & ethics](#rights--ethics). What you get instead are reusable artifacts:
+
+| Artifact | What it gives you |
+|---|---|
+| [Training config](case-study/ch1b3-arch/config/ch1b3_krea2_raw.yaml) | a proven starting point for your own run |
+| [ComfyUI workflow](case-study/ch1b3-arch/workflow/ch1b3_comfyui.json) | a template — plug in your own LoRA |
+| [Caption examples](case-study/ch1b3-arch/captions/) | the vocabulary design, as text |
+| [Prompts + seeds](case-study/ch1b3-arch/prompts.md) | how the result gallery was produced |
 
 <!-- ![before/after](assets/before_after.jpg) -->
-*Same prompt, same seed — base model vs. LoRA.*
+*Same prompt, same seed — base model vs. LoRA. Outputs are shown solely to document the method.*
 
-All artifacts are in [`case-study/ch1b3-arch/`](case-study/ch1b3-arch/):
-the [config](case-study/ch1b3-arch/config/ch1b3_krea2_raw.yaml), the
-[ComfyUI workflow](case-study/ch1b3-arch/workflow/ch1b3_comfyui.json),
-real [caption examples](case-study/ch1b3-arch/captions/) and
-[prompts + seeds](case-study/ch1b3-arch/prompts.md) for every image in this repo.
+## How to use this playbook
 
-## Quick start — try the example in 5 minutes
-
-1. Download the LoRA from [Hugging Face](https://huggingface.co/gsnprofile/arch_concepts) into `ComfyUI/models/loras/`
-2. Drag [`ch1b3_comfyui.json`](case-study/ch1b3-arch/workflow/ch1b3_comfyui.json) into ComfyUI
-3. Install missing custom nodes (list inside the case study)
-4. Start the prompt with `in style of CH1B3`, use the vocabulary from [prompts.md](case-study/ch1b3-arch/prompts.md)
-
-Then read the guide and train **your own** style on **your own** material.
+1. Read [ch.1](docs/01-dataset-curation.md)–[ch.2](docs/02-captioning.md): curate and caption material **you own or have licensed**
+2. Adapt the [config](case-study/ch1b3-arch/config/ch1b3_krea2_raw.yaml) to your dataset — ch.3 tells you which knobs matter
+3. Train, then pick a checkpoint with the fixed-seed tests from [ch.5](docs/05-evaluation-iteration.md)
+4. Load the [workflow template](case-study/ch1b3-arch/workflow/ch1b3_comfyui.json), plug in your LoRA: generate → paintover
 
 ## What this guide is not
 
 - Not a survey of every trainer and model — one proven path, explained deeply
 - Not a list of prompt tricks — control comes from dataset design, not prompting
-- The case-study dataset is **not** redistributed — only the method and a few examples
+- Not a model release — no weights, no dataset images; the method and templates only
 
 ## Rights & ethics
 
-Train on work you created or have the rights to use. Respect studio NDAs and
-client agreements. The guide includes a checklist for this in
-[chapter 1](docs/01-dataset-curation.md).
+- **For your production work:** train only on material you created or have the rights to use. Respect studio NDAs and client agreements — checklist in [chapter 1](docs/01-dataset-curation.md).
+- **About the case study:** CH1B3 was trained on third-party concept art collected from public sources, as a personal technical study. Neither the dataset nor the trained weights are published; generated outputs are shown only to document how the method works.
+- Replicating a recognizable style of another artist carries ethical and legal questions — weigh them before any commercial use.
 
 ## Reproducibility
 
@@ -87,10 +93,13 @@ client agreements. The guide includes a checklist for this in
 | Hardware | 1× RTX 4090, 24 GB · `<steps>` steps · ~`<hours>` h |
 | ComfyUI | `<version>`, custom nodes pinned |
 
+The exact run is not publicly reproducible — the dataset is not redistributed.
+The config and workflow are provided as templates for your own data.
+
 ## License
 
 - Guide, images, configs, workflows: [CC BY 4.0](LICENSE)
-- LoRA weights: on Hugging Face, subject to the Krea 2 base model license
+- No model weights or dataset images are distributed by the author
 
 ## Citation
 
