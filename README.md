@@ -46,8 +46,8 @@ The core idea: A LoRA that can only reproduce its training images is a badly tra
 Every chapter is demonstrated on a complete training run — stylized architecture concepts:
 
 - ~1,600 reference images, hand-designed caption vocabulary
-- Krea 2 Raw + ostris/ai-toolkit, a single RTX 4090 (24 GB)
-- Trigger: `in style of CH1B3`
+- Krea 2 Raw + ostris/ai-toolkit, train on a single NVIDIA H100 (80 GB)
+- ComfyUI workflow with additional Noise Injection runs on RTX 4090 (24 GB)
 
 **This is a method publication: no weights and no dataset images are distributed.**
 The case study was a personal technical study on third-party reference art —
