@@ -66,7 +66,7 @@ see [Rights & ethics](#rights--ethics). What you get instead are reusable artifa
 ## How to use this playbook
 
 1. Read [ch.1](docs/01-dataset-curation.md)–[ch.2](docs/02-captioning.md): curate and caption material **you own or have licensed**
-2. Adapt the [config](case-study/ch1b3-arch/config/ch1b3_krea2_raw.yaml) to your dataset — ch.3 tells you which knobs matter
+2. Adapt the [config](case-study/ch1b3-arch/config/ch1b3_krea2_raw.yaml) to your dataset — ch.3 tells you which parameter matter
 3. Train, then pick a checkpoint with the fixed-seed tests from [ch.5](docs/05-evaluation-iteration.md)
 4. Load the [workflow template](case-study/ch1b3-arch/workflow/ch1b3_comfyui.json), plug in your LoRA: generate → paintover
 
