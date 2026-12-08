@@ -37,7 +37,6 @@ No ML background required. Every term is explained in artist language
 | 2 · Caption | [Captioning](docs/02-captioning.md) | How do I make the model controllable with words? |
 | 3 · Train | [Training](docs/03-training.md) | Which settings actually matter, and why? |
 | 4 · Generate | [Inference](docs/04-inference.md) | How do I use it in real production work? |
-| 5 · Iterate | [Evaluation & v2](docs/05-evaluation-iteration.md) | Is it good? What do I fix — the data or the knobs? |
 
 The core idea: A LoRA that can only reproduce its training images is a badly trained LoRA. A dataset should teach the **essence of a style** or character, not copy pixels.
 
