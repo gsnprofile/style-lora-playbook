@@ -7,11 +7,14 @@ A practical LoRA training method for working 2D artists — concept art, matte p
 
 [![Docs: CC BY 4.0](https://img.shields.io/badge/docs-CC%20BY%204.0-blue)](LICENSE)
 [![Trainer](https://img.shields.io/badge/trainer-ostris%2Fai--toolkit-orange)](https://github.com/ostris/ai-toolkit)
-[![Release: method only](https://img.shields.io/badge/release-method%20only%20·%20no%20weights-lightgrey)](#rights--ethics)
+[![Release: method only](https://img.shields.io/badge/release-method%20only%20%C2%B7%20no%20weights-lightgrey)](#rights--ethics)
 
 English | [Русский](README.ru.md)
 
-<!-- ![hero](assets/hero.jpg) -->
+![Orthodox chapel — a subject absent from the training dataset](assets/hero.jpg)
+
+*Generalization test: an Orthodox chapel — a subject that never appeared in the training dataset.
+The LoRA interprets the style rather than reproducing pixels, carrying the same visual language to an unseen subject.*
 
 </div>
 
@@ -24,12 +27,11 @@ that must stay consistent — across shots, episodes, artists and iterations.
 This guide shows how to capture that style in a LoRA and reproduce it at
 production quality, under your art direction.
 
-No ML background required. Every term is explained in artist language
-([glossary](docs/glossary.md)), every step is demonstrated on a real project - **Train lokr for a Stylized Houses Concepts**.
+No ML background required. Every term is explained in plain language for artists
+([glossary](docs/glossary.md)), every step is demonstrated on a real project —
+**training a LoRA for stylized house concepts**.
 
 ## The method
-
-<!-- ![pipeline](assets/pipeline.png) -->
 
 | Stage | Chapter | The artist's question it answers |
 |---|---|---|
@@ -38,15 +40,15 @@ No ML background required. Every term is explained in artist language
 | 3 · Train | [Training](docs/03-training.md) | Which settings actually matter, and why? |
 | 4 · Generate | [Inference](docs/04-inference.md) | How do I use it in real production work? |
 
-The core idea: A LoRA that can only reproduce its training images is a badly trained LoRA. A dataset should teach the **essence of a style** or character, not copy pixels.
+The core idea: A LoRA that can only reproduce its training images is a badly trained LoRA. A dataset should teach the **essence of a style** or a character, not copy pixels.
 
-## The worked example: Stylized Houses Concepts LoRA
+## The worked example: Stylized House Concepts LoRA
 
 Every chapter is demonstrated on a complete training run — stylized architecture concepts:
 
 - ~1,600 reference images, hand-designed caption vocabulary
-- Krea 2 Raw + ostris/ai-toolkit, train on a single NVIDIA H100 (80 GB)
-- ComfyUI workflow with additional Noise Injection runs on RTX 4090 (24 GB)
+- Krea 2 Raw + ostris/ai-toolkit, trained on a single NVIDIA H100 (80 GB)
+- ComfyUI workflow with additional Noise Injection runs on an RTX 4090 (24 GB)
 
 **This is a method publication: no weights and no dataset images are distributed.**
 The case study was a personal technical study on third-party reference art —
@@ -57,16 +59,13 @@ see [Rights & ethics](#rights--ethics). What you get instead are reusable artifa
 | [Training config](case-study/ch1b3-arch/config/ch1b3_krea2_raw.yaml) | a proven starting point for your own run |
 | [ComfyUI workflow](case-study/ch1b3-arch/workflow/ch1b3_comfyui.json) | a template — plug in your own LoRA |
 | [Caption examples](case-study/ch1b3-arch/captions/) | the vocabulary design, as text |
-| [Prompts + seeds](case-study/ch1b3-arch/prompts.md) | how the result gallery was produced |
-
-<!-- ![before/after](assets/before_after.jpg) -->
-???*Same prompt, same seed — base model vs. LoRA. Outputs are shown solely to document the method.*???
+| [Prompts + seeds](case-study/ch1b3-arch/prompts.md) | how the header image was produced |
 
 ## How to use this playbook
 
 1. Read [ch.1](docs/01-dataset-curation.md)–[ch.2](docs/02-captioning.md): curate and caption material **you own or have licensed**
-2. Adapt the [config](case-study/ch1b3-arch/config/ch1b3_krea2_raw.yaml) to your dataset — ch.3 tells you which parameter matter
-3. Train, then pick a checkpoint with the fixed-seed tests from [ch.4]().
+2. Adapt the [config](case-study/ch1b3-arch/config/ch1b3_krea2_raw.yaml) to your dataset — ch.3 tells you which parameters matter
+3. Train, then pick a checkpoint with the fixed-seed tests from [ch.4](docs/04-inference.md).
 4. Load the [workflow template](case-study/ch1b3-arch/workflow/ch1b3_comfyui.json), plug in your LoRA: generate → paintover
 
 ## What this guide is not
@@ -78,16 +77,16 @@ see [Rights & ethics](#rights--ethics). What you get instead are reusable artifa
 ## Rights & ethics
 
 - **For your production work:** train only on material you created or have the rights to use. Respect studio NDAs and client agreements — checklist in [chapter 1](docs/01-dataset-curation.md).
-- **About the case study:** **Stylized Houses Concepts LoRA** was trained on third-party concept art collected from public sources, as a personal, non-commercial technical study. Neither the dataset nor the trained weights are published; generated outputs are shown only to document how the method works.
-- Replicating a recognizable style of another artist carries ethical and legal questions — weigh them before any commercial use.
+- **About the case study:** the **Stylized House Concepts LoRA** was trained on third-party concept art collected from public sources, as a personal, non-commercial technical study. Neither the dataset nor the trained weights are published; generated outputs are shown only to document how the method works.
+- Replicating a recognizable style of another artist raises ethical and legal questions — weigh them before any commercial use.
 
 ## Reproducibility
 
 | | |
 |---|---|
-| Base model | Krea 2 Raw (LoRA works with Krea 2 Turbo well) |
+| Base model | Krea 2 Raw (the LoRA also works well with Krea 2 Turbo) |
 | Trainer | ostris/ai-toolkit @ `<commit>` |
-| Hardware | H100, 80 GB, for train, RTX 4090, 24 GB, for generate |
+| Hardware | NVIDIA H100 (80 GB) — training · RTX 4090 (24 GB) — inference |
 | ComfyUI | `<version>`, custom nodes pinned |
 
 The exact run is not publicly reproducible — the dataset is not redistributed.
