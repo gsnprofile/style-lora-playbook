@@ -85,7 +85,7 @@ see [Rights & ethics](#rights--ethics). What you get instead are reusable artifa
 
 | | |
 |---|---|
-| Base model | Krea 2 Raw (LoRA transfers to Turbo) |
+| Base model | Krea 2 Raw (LoRA works with Krea 2 Turbo well) |
 | Trainer | ostris/ai-toolkit @ `<commit>` |
 | Hardware | 1× RTX 4090, 24 GB · `<steps>` steps · ~`<hours>` h |
 | ComfyUI | `<version>`, custom nodes pinned |
