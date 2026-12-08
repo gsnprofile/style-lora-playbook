@@ -39,8 +39,7 @@ No ML background required. Every term is explained in artist language
 | 4 · Generate | [Inference](docs/04-inference.md) | How do I use it in real production work? |
 | 5 · Iterate | [Evaluation & v2](docs/05-evaluation-iteration.md) | Is it good? What do I fix — the data or the knobs? |
 
-The core idea: **a LoRA is not "prompt magic" — it is a dataset design problem.**
-80% of the result is decided before training starts.
+The core idea: A LoRA that can only reproduce its training images is a badly trained LoRA. A dataset should teach the **essence of a style** or character, not copy pixels.
 
 ## The worked example: CH1B3
 
