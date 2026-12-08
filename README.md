@@ -79,7 +79,7 @@ see [Rights & ethics](#rights--ethics). What you get instead are reusable artifa
 ## Rights & ethics
 
 - **For your production work:** train only on material you created or have the rights to use. Respect studio NDAs and client agreements — checklist in [chapter 1](docs/01-dataset-curation.md).
-- **About the case study:** CH1B3 was trained on third-party concept art collected from public sources, as a personal technical study. Neither the dataset nor the trained weights are published; generated outputs are shown only to document how the method works.
+- **About the case study:** **Stylized Houses Concepts LoRA** was trained on third-party concept art collected from public sources, as a personal technical study. Neither the dataset nor the trained weights are published; generated outputs are shown only to document how the method works.
 - Replicating a recognizable style of another artist carries ethical and legal questions — weigh them before any commercial use.
 
 ## Reproducibility
