@@ -61,7 +61,7 @@ see [Rights & ethics](#rights--ethics). What you get instead are reusable artifa
 | [Prompts + seeds](case-study/ch1b3-arch/prompts.md) | how the result gallery was produced |
 
 <!-- ![before/after](assets/before_after.jpg) -->
-*Same prompt, same seed — base model vs. LoRA. Outputs are shown solely to document the method.*
+???*Same prompt, same seed — base model vs. LoRA. Outputs are shown solely to document the method.*???
 
 ## How to use this playbook
 
