@@ -11,7 +11,7 @@ A practical LoRA training method for working 2D artists — concept art, matte p
 
 English | [Русский](README.ru.md)
 
-![Orthodox chapel — a subject absent from the training dataset](assets/hero.jpg)
+![Orthodox chapel — a subject absent from the training dataset|256](assets/hero.jpg)
 
 *Generalization test: an Orthodox chapel — a subject that never appeared in the training dataset.
 The LoRA interprets the style rather than reproducing pixels, carrying the same visual language to an unseen subject.*
