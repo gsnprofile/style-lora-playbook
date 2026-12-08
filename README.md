@@ -41,7 +41,7 @@ No ML background required. Every term is explained in artist language
 
 The core idea: A LoRA that can only reproduce its training images is a badly trained LoRA. A dataset should teach the **essence of a style** or character, not copy pixels.
 
-## The worked example: CH1B3
+## The worked example: Stylized Houses Concepts LoRA
 
 Every chapter is demonstrated on a complete training run — stylized architecture concepts:
 
