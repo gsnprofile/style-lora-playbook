@@ -66,7 +66,7 @@ see [Rights & ethics](#rights--ethics). What you get instead are reusable artifa
 
 1. Read [ch.1](docs/01-dataset-curation.md)–[ch.2](docs/02-captioning.md): curate and caption material **you own or have licensed**
 2. Adapt the [config](case-study/ch1b3-arch/config/ch1b3_krea2_raw.yaml) to your dataset — ch.3 tells you which parameter matter
-3. Train, then pick a checkpoint with the fixed-seed tests from [ch.4]()
+3. Train, then pick a checkpoint with the fixed-seed tests from [ch.4]().
 4. Load the [workflow template](case-study/ch1b3-arch/workflow/ch1b3_comfyui.json), plug in your LoRA: generate → paintover
 
 ## What this guide is not
@@ -87,7 +87,7 @@ see [Rights & ethics](#rights--ethics). What you get instead are reusable artifa
 |---|---|
 | Base model | Krea 2 Raw (LoRA works with Krea 2 Turbo well) |
 | Trainer | ostris/ai-toolkit @ `<commit>` |
-| Hardware | 1× RTX 4090, 24 GB · `<steps>` steps · ~`<hours>` h |
+| Hardware | H100, 80 GB, for train, RTX 4090, 24 GB, for generate |
 | ComfyUI | `<version>`, custom nodes pinned |
 
 The exact run is not publicly reproducible — the dataset is not redistributed.
