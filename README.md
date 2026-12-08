@@ -25,8 +25,7 @@ This guide shows how to capture that style in a LoRA and reproduce it at
 production quality, under your art direction.
 
 No ML background required. Every term is explained in artist language
-([glossary](docs/glossary.md)), every step is demonstrated on a real project,
-including the failures.
+([glossary](docs/glossary.md)), every step is demonstrated on a real project - train lokr for Stylized Houses Concepts.
 
 ## The method
 
