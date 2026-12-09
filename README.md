@@ -110,4 +110,4 @@ The config and workflow are provided as templates for your own data.
 
 ## Acknowledgements
 
-[ostris/ai-toolkit](https://github.com/ostris/ai-toolkit) · [ComfyUI](https://github.com/comfyanonymous/ComfyUI) · [Krea](https://huggingface.co/krea)
+[ostris/ai-toolkit](https://github.com/ostris/ai-toolkit) · [ComfyUI](https://github.com/comfyanonymous/ComfyUI) · [Krea](https://huggingface.co/krea) · [alvdansen — LoRA training & captioning guides](https://huggingface.co/alvdansen)
