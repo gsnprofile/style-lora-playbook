@@ -1,6 +1,9 @@
 # 1 · Dataset Curation
 
-**Dataset curation is possibly the most important step in creating your model.** Before a single training step runs, the dataset already decides most of the result. This chapter is about building a dataset that teaches a style — not a photocopier.
+> "Possibly the most important step in creation of your model starts with dataset curation."
+> — alvdansen, [How I train a LoRA: m3lt style training overview](https://huggingface.co/blog/alvdansen/training-lora-m3lt)
+
+Before a single training step runs, the dataset already decides most of the result. This chapter is about building a dataset that teaches a style — not a photocopier.
 
 ## The memorization trap
 
@@ -9,6 +12,14 @@
 The goal of a dataset is to make the model **understand the essence of a style or a character**, not to copy pixels. If your LoRA can only redraw what it has seen, it has learned nothing useful — production work always asks for subjects, angles and situations that were never in the dataset.
 
 The test is simple: ask the model for something absent from the dataset and see whether the style survives. The chapel in the [README](../README.md) header is exactly this test — an Orthodox chapel, a subject the training set never contained, rendered in the learned visual language.
+
+## Frequency is importance
+
+One mechanism governs everything in this chapter: **the frequency with which a word, phrase — or visual motif — appears across the dataset signals its importance.** Consistent repetition binds a term to the concept you are training; whatever is never named gets absorbed into the token instead.
+
+That is why `in the style of TOK` appears in **every** caption — it becomes the handle you can invoke later. The inverse is just as important: **name once what you do not want repeated; repeat what you want to invoke.** A `red hat` mentioned only in the one image where it appears stays a controllable variable. A phrase present everywhere becomes part of the model's vocabulary.
+
+The same logic applies to images: a pose, a background or a subject that appears in every picture gets baked into the token. The rest of this chapter is essentially the management of frequency.
 
 ## Curate a board, not a pile
 
@@ -46,7 +57,7 @@ Without these, the token fuses with "the thing that is always in the frame" — 
 
 ## Captions are part of the dataset
 
-Images teach the model what the style looks like. **Captions teach it what is *not* the style.** The model learns far more flexibly when it is told, image by image, where the background ends and the clothing begins.
+Images teach the model what the style looks like. **Captions teach it what is *not* the style.** The model learns far more flexibly when it is told, image by image, where the background ends and the clothing begins. The principles below build on alvdansen's [key observations on effective captioning](https://huggingface.co/blog/alvdansen/enhancing-lora-training-through-effective-captions).
 
 The rule: **everything that should not become part of the style or character must be explicitly named.**
 
@@ -72,12 +83,6 @@ a drawing of an old man with a beard in the style of TOK
 a painting of a woman with red hair in a bubble in the style of TOK
 an illustration of a woman with blonde hair and a pink shirt in the style of TOK
 ```
-
-### Frequency is importance
-
-A word or phrase repeated across the whole dataset signals importance. That is why `in the style of TOK` appears in **every** caption — it becomes the handle you can invoke later.
-
-The inverse is just as important: **name once what you do not want repeated; repeat what you want to invoke.** A `red hat` mentioned only in the one image where it appears stays a variable. A phrase present everywhere becomes part of the model's vocabulary.
 
 ### Describe only what is in the frame
 
@@ -117,12 +122,17 @@ Real caption examples from the case study (text only, no dataset images) live in
 - [ ] The dataset reads as one art-directed board: shared palette, composition language, mood
 - [ ] Split into logical subsets; no single pose or background dominates
 - [ ] 10–15% of the set are empty scenes without the main subject
+- [ ] The trigger phrase is in every caption
 - [ ] Every variable (background, clothing, pose) is named where it appears
 - [ ] No established style words (`watercolor`, `anime`, …); generic medium words instead
-- [ ] The trigger phrase is in every caption
 - [ ] Captions describe only what is in the frame
 - [ ] Basic shape language and texture detail are named where useful
 - [ ] Narrative-first captions; format mixing is optional
+
+## Sources
+
+- alvdansen — [How I train a LoRA: m3lt style training overview](https://huggingface.co/blog/alvdansen/training-lora-m3lt) (July 2024): dataset curation, subsets, aesthetic coherence.
+- alvdansen — [Enhancing Image Model Dreambooth Training Through Effective Captioning](https://huggingface.co/blog/alvdansen/enhancing-lora-training-through-effective-captions) (June 2024): frequency, naming variables, format mixing, not naming the style.
 
 ---
 
