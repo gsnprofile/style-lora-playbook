@@ -79,17 +79,6 @@ A word or phrase repeated across the whole dataset signals importance. That is w
 
 The inverse is just as important: **name once what you do not want repeated; repeat what you want to invoke.** A `red hat` mentioned only in the one image where it appears stays a variable. A phrase present everywhere becomes part of the model's vocabulary.
 
-### A working caption formula
-
-```text
-[Who / What] + [Doing what / Where] + [Clothing / background details] + in the style of [YOUR_TOKEN]
-```
-
-Two more things worth naming inside this formula:
-
-- **Basic shape language.** The base model already carries implicit associations between form words and visuals — the bouba/kiki effect is a good intuition: rounded reads soft, spiky reads sharp. Words like `rounded`, `chunky`, `angular`, `tapered` give the training something to hold on to besides pixels.
-- **Texture detail.** How worked-out the surfaces are — `clean flat shapes`, `rough brush texture` — is another handle the model can use.
-
 ### Describe only what is in the frame
 
 If it is a close-up, do not describe the shoes. Captions that invent off-frame content teach the model to hallucinate it later.
@@ -105,6 +94,17 @@ Simple:     a girl in the style of TOK
 ```
 
 The unique token goes into **every** format. But note: on modern architectures with T5-based text encoders (Krea 2 among them), **narrative captions work best**. Treat the mix as optional seasoning for robustness, not as the rule — narrative first.
+
+### A working caption formula
+
+```text
+[Who / What] + [Doing what / Where] + [Clothing / background details] + in the style of [YOUR_TOKEN]
+```
+
+Two more things worth naming inside this formula:
+
+- **Basic shape language.** The base model already carries implicit associations between form words and visuals — the bouba/kiki effect is a good intuition: rounded reads soft, spiky reads sharp. Words like `rounded`, `chunky`, `angular`, `tapered` give the training something to hold on to besides pixels.
+- **Texture detail.** How worked-out the surfaces are — `clean flat shapes`, `rough brush texture` — is another handle the model can use.
 
 ## In the CH1B3 example
 
