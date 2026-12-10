@@ -22,6 +22,15 @@ That is why `in the style of CH1B3` appears in **every** caption — it becomes 
 
 The same logic applies to images: a pose, a background or a subject that appears in every picture gets baked into the token. The rest of this chapter is essentially the management of frequency.
 
+## Split the dataset into subsets
+
+Do not build one giant pile. Split the dataset into **logical subsets** — for a character: pose A, pose B, pose C; for a style: subject families (interiors, exteriors, props, environments).
+
+Why:
+
+- The model stops overfitting to whatever pose or background happens to dominate.
+- You can balance coverage without collecting a giant dataset.
+
 ## Curate a board, not a pile
 
 A dataset is an **art-directed reference board**, not a folder of "everything by one artist". Select for coherence:
@@ -31,18 +40,6 @@ A dataset is an **art-directed reference board**, not a folder of "everything by
 - **One mood** — the images should feel like they belong to the same project.
 
 Random images by the same artist can still teach conflicting things. Curate as if you were building a style guide for a team: every image should answer "yes, this is what our style looks like".
-
-## Split the dataset into subsets
-
-Do not build one giant pile. Split the dataset into **logical subsets** — for a character: pose A, pose B, pose C; for a style: subject families (interiors, exteriors, props, environments).
-
-Why:
-
-- The model stops overfitting to whatever pose or background happens to dominate.
-- You can balance coverage without collecting a giant dataset.
-- Each subset can be weighted independently at training time.
-
-In ai-toolkit, each subset is simply its own entry under `datasets:` with its own repeat count — details in [chapter 3](03-training.md).
 
 ## Leave room for empty scenes
 
