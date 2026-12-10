@@ -48,9 +48,9 @@ Random images by the same artist can still teach conflicting things. Curate as i
 For a style LoRA, **10–15% of the dataset should contain no main subject at all**: empty interiors, landscapes, rooms without characters. This is what teaches the model that the style lives independently of the subject.
 
 ```text
-an empty room with a window and a red light in the style of TOK
-an empty room with a window and a wooden floor in the style of TOK
-a drawing of a room with a potted plant in the style of TOK
+an empty room with a window and a red light in the style of CH1B3
+an empty room with a window and a wooden floor in the style of CH1B3
+a drawing of a room with a potted plant in the style of CH1B3
 ```
 
 Without these, the token fuses with "the thing that is always in the frame" — and the LoRA fails the chapel test.
