@@ -31,6 +31,8 @@ Why:
 - The model stops overfitting to whatever pose or background happens to dominate.
 - You can balance coverage without collecting a giant dataset.
 
+You can control dataset subsets either with the `datasets` parameter in ai-toolkit or with a dedicated phrase-token in the captions — a recurring phrase that marks every caption of a subset, so the frequency principle above works per subset.
+
 ## Curate a board, not a pile
 
 A dataset is an **art-directed reference board**, not a folder of "everything by one artist". Select for coherence:
