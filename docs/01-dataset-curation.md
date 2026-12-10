@@ -93,9 +93,9 @@ If it is a close-up, do not describe the shoes. Captions that invent off-frame c
 A known robustness trick is to mix caption formats — roughly a third each:
 
 ```text
-Narrative:  a portrait of a girl in a red hat and blue glasses in the style of TOK
-List:       girl, red hat, blue glasses, portrait, in the style of TOK
-Simple:     a girl in the style of TOK
+Narrative:  a portrait of a girl in a red hat and blue glasses in the style of CH1B3
+List:       girl, red hat, blue glasses, portrait, in the style of CH1B3
+Simple:     a girl in the style of CH1B3
 ```
 
 The unique token goes into **every** format. But note: on modern architectures with T5-based text encoders (Krea 2 among them), **narrative captions work best**. Treat the mix as optional seasoning for robustness, not as the rule — narrative first.
