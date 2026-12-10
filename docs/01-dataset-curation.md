@@ -108,7 +108,7 @@ The unique token goes into **every** format. But note: on modern architectures w
 
 The formula is a starting point, not a closed checklist. What else is worth naming is **your call as an artist** — you know which aspects carry your style. The two points below are only examples of what you might find useful, not a required list:
 
-- **Basic shape language.** The base model already carries implicit associations between form words and visuals — the bouba/kiki effect is a good intuition: rounded reads soft, spiky reads sharp. Words like `rounded`, `chunky`, `angular`, `tapered` can give the training something to hold on to besides pixels.
+- **Basic shape language.** Your shapes are bouba or kiki — rounded and soft, or spiky and sharp. The base model already carries implicit associations between form words and visuals (the bouba/kiki effect), so words like `rounded`, `chunky`, `angular`, `tapered` can give the training something to hold on to besides pixels.
 - **Texture detail.** How worked-out the surfaces are — `clean flat shapes`, `rough brush texture` — is another aspect you can put into words.
 
 If something else defines your style — line weight, lighting logic, palette behavior, level of abstraction — name it. There is no universal list: you decide what is worth capturing in your dataset.
