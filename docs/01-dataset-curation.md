@@ -1,7 +1,7 @@
 # 1 · Dataset Curation
 
 > "Possibly the most important step in creation of your model starts with dataset curation."
-> — alvdansen, [How I train a LoRA: m3lt style training overview](https://huggingface.co/blog/alvdansen/training-lora-m3lt)
+> — Minta Carlson, Alvdansen Labs, [How I train a LoRA: m3lt style training overview](https://huggingface.co/blog/alvdansen/training-lora-m3lt)
 
 Before a single training step runs, the dataset already decides most of the result. This chapter is about building a dataset that teaches a style — not a photocopier.
 
