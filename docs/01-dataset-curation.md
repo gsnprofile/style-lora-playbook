@@ -66,8 +66,8 @@ The rule: **everything that should not become part of the style or character mus
 Caption the variables — background, clothing, pose, lighting — precisely because you do *not* want them baked into the token:
 
 ```text
-a woman sitting in front of a television watching a show in the style of TOK
-a girl looking out the window at the sunset in the style of TOK
+a woman sitting in front of a television watching a show in the style of CH1B3
+a girl looking out the window at the sunset in the style of CH1B3
 ```
 
 Name the elements that are not directly related to the concept you are training. What is named stays controllable; what is never named gets absorbed.
