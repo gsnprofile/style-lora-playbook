@@ -79,9 +79,9 @@ Do **not** write `watercolor`, `anime`, `pixel art` or any other established sty
 Use generic medium words instead — `drawing`, `painting`, `illustration` — and let the token absorb the actual style:
 
 ```text
-a drawing of an old man with a beard in the style of TOK
-a painting of a woman with red hair in a bubble in the style of TOK
-an illustration of a woman with blonde hair and a pink shirt in the style of TOK
+a drawing of an old man with a beard in the style of CH1B3
+a painting of a woman with red hair in a bubble in the style of CH1B3
+an illustration of a woman with blonde hair and a pink shirt in the style of CH1B3
 ```
 
 ### Describe only what is in the frame
