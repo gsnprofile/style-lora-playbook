@@ -17,7 +17,7 @@ The test is simple: ask the model for something absent from the dataset and see 
 
 One mechanism governs everything in this chapter: **the frequency with which a word, phrase — or visual motif — appears across the dataset signals its importance.** Consistent repetition binds a term to the concept you are training; whatever is never named gets absorbed into the token instead.
 
-That is why `in the style of CH1B3` appears in **every** caption — it becomes the handle you can invoke later. The inverse is just as important: **name once what you do not want repeated; repeat what you want to invoke.** A `red hat` mentioned only in the one image where it appears stays a controllable variable. A phrase present everywhere becomes part of the model's vocabulary.
+That is why `in the style of CH1B3` appears in **every** caption — it becomes the handle you can invoke later. The inverse is just as important: **name once what you do not want repeated; repeat what you want to invoke.** A `red hat` mentioned only in the one image where it appears stays a controllable variable. A phrase present everywhere becomes part of the model's vocabulary. [In the CH1B3 example](#in-the-ch1b3-example) below.
 
 The same logic applies to images: a pose, a background or a subject that appears in every picture gets baked into the token. The rest of this chapter is essentially the management of frequency.
 
