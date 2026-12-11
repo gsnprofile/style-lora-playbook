@@ -117,7 +117,7 @@ If something else defines your style — line weight, lighting logic, palette be
 
 The case study dataset is ~1,600 stylized architecture concepts with a hand-designed caption vocabulary. The payoff of subject/style separation is visible in the [README](../README.md) header: an Orthodox chapel — a subject that never appeared in the dataset — still renders in the learned style.
 
-Real caption examples from the case study (text only, no dataset images) live in [`case-study/ch1b3-arch/captions/`](../case-study/ch1b3-arch/captions/).
+Real caption examples from the case study (text only, no dataset images) live in [`Stylized_Houses_Concept_LoRA/Dataset_Captions`](../case-study/Stylized_Houses_Concept_LoRA/Dataset_Captions.txt).
 
 ## Checklist
 
