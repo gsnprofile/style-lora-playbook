@@ -74,7 +74,50 @@ Server off entirely: `pkill -f 'bin/ollama serve'`. Model loads into CPU / OOM �
 
 ## 6 · The captioning pass
 
-_The exact prompt used for the Stylized House Concepts LoRA and the batch script will be published in this section._ The shape: the prompt tells the model what to name and what to leave unnamed (ch. 1) → a script walks the image folder and sends each image through the Python client → `.txt` drafts land next to the images → you normalize them into the controlled vocabulary, `in style of CH1B3` in every caption.
+The prompt is where your art direction becomes machine-readable. Everything from [chapter 1](01-dataset-curation.md) — name what must not bake into the style, never name the style itself, keep the trigger in every line — has to be written down as instructions. **There is no universal prompt: you write one for your own material.**
+
+### Write your own prompt
+
+Encode five things:
+
+1. **What the model is looking at** — one sentence about your dataset, without naming the style.
+2. **What to describe, in order** — subject and scale, regional/structural features, elements and props, environment and composition, mood, shape language, materials and wear.
+3. **What is forbidden** — style words (`painterly`, `concept art`, `anime`, `render`), invisible sides and interiors, the neutral background, quality judgments (`beautiful`, `masterpiece`).
+4. **Output language** — state it explicitly. The prompt itself can be in any language you think in: the CH1B3 prompt is written in Russian and demands English captions.
+5. **Formats and the trigger** — narrative / list / simple, each ending with `in style of YOUR_TOKEN`.
+
+The case-study prompt is published as-is: [`captioning/prompt.txt`](../case-study/ch1b3-arch/captioning/prompt.txt). Read it as a reference, not a template to copy blindly — its rules describe *architecture*; yours will describe something else.
+
+### Create the script
+
+Put a `captioner.py` next to your prompt — the case-study version is [`captioning/captioner.py`](../case-study/ch1b3-arch/captioning/captioner.py). It walks a folder, sends each image with the prompt through the Python client, and writes a same-named `.txt` beside every image — the layout ai-toolkit expects.
+
+```bash
+conda activate ollama
+python captioner.py qwen3-vl:32b-instruct-q4_K_M ~/Houses_ConceptArt/
+```
+
+What to change for your dataset:
+
+| In the script | Change to |
+|---|---|
+| `TOKEN` | your trigger token |
+| `PROMPT_TEMPLATE` | your prompt |
+| `FORMATS` / `PATTERN` | your format mix (CH1B3: ~50/30/20, deterministic) |
+| `MAX_SIDE` | downscale limit — 1024 was enough to read signage here |
+
+Design details worth keeping:
+
+- **Resume-safe** — images whose `.txt` already contains the trigger are skipped, so a stopped run continues.
+- **Nothing is lost** — an existing `.txt` (e.g. tagger output) is renamed to `.tags.txt`, not overwritten.
+- **Trigger guaranteed** — appended automatically if the model forgot it.
+- **Deterministic formats** — the mix comes from a fixed pattern, not randomness, so a re-run is reproducible.
+
+### Then review by hand
+
+The script produces drafts. Normalize them into your controlled vocabulary, check that every line carries the trigger, and run the rights check from [chapter 1](01-dataset-curation.md).
+
+> **Lesson from this run.** The CH1B3 prompt says *"quote short signage text"* — that is exactly how brand names and character names ended up in ~20 captions. If you quote signage, add a rule: *do not transcribe brand names, logos or character names — describe them generically*.
 
 ## Checklist
 
