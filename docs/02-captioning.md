@@ -113,12 +113,6 @@ Design details worth keeping:
 - **Trigger guaranteed** — appended automatically if the model forgot it.
 - **Deterministic formats** — the mix comes from a fixed pattern, not randomness, so a re-run is reproducible.
 
-### Then review by hand
-
-The script produces drafts. Normalize them into your controlled vocabulary, check that every line carries the trigger, and run the rights check from [chapter 1](01-dataset-curation.md).
-
-> **Lesson from this run.** The CH1B3 prompt says *"quote short signage text"* — that is exactly how brand names and character names ended up in ~20 captions. If you quote signage, add a rule: *do not transcribe brand names, logos or character names — describe them generically*.
-
 ## Checklist
 
 - [ ] env active; `pip show ollama` finds the client; `--version` ≥ 0.12.7
