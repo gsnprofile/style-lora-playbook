@@ -94,7 +94,7 @@ Put a `captioner.py` next to your prompt — the case-study version is [`caption
 
 ```bash
 conda activate ollama
-python captioner.py qwen3-vl:32b-instruct-q4_K_M ~/Houses_ConceptArt/
+python captioner.py qwen3-vl:32b-instruct-q4_K_M ~/Path-to/Your-Dataset-Folder
 ```
 
 What to change for your dataset:
