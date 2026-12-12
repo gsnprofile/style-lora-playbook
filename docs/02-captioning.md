@@ -90,7 +90,7 @@ The case-study prompt is published as-is: [`captioning/prompt.txt`](../case-stud
 
 ### Create the script
 
-Put a `captioner.py` next to your prompt — the case-study version is [`captioning/captioner.py`](../case-study/ch1b3-arch/captioning/captioner.py). It walks a folder, sends each image with the prompt through the Python client, and writes a same-named `.txt` beside every image — the layout ai-toolkit expects.
+Put a `captioner.py` next to your prompt — the case-study version is [`captioner.py`](../case-study/Stylized_Houses_Concepts_LoRA/Captioner.py). It walks a folder, sends each image with the prompt through the Python client, and writes a same-named `.txt` beside every image — the layout ai-toolkit expects.
 
 ```bash
 conda activate ollama
