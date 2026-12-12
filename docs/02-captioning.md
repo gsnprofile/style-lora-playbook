@@ -121,6 +121,8 @@ Design details worth keeping:
 - [ ] `ollama stop` frees the GPU before ComfyUI
 - [ ] drafts rewritten into the controlled vocabulary — never used raw
 
+Your dataset is ready — every image has its caption, and the decisions that matter most are already made. Time to train.
+
 ---
 
 **Next:** [3 · Training](03-training.md) — the ai-toolkit config, parameter by parameter.
