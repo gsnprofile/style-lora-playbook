@@ -86,7 +86,7 @@ Encode five things:
 4. **Output language** — state it explicitly. The prompt itself can be in any language you think in: the CH1B3 prompt is written in Russian and demands English captions.
 5. **Formats and the trigger** — narrative / list / simple, each ending with `in style of YOUR_TOKEN`.
 
-The case-study prompt is published as-is: [`captioning/prompt.txt`](../case-study/ch1b3-arch/captioning/prompt.txt). Read it as a reference, not a template to copy blindly — its rules describe *architecture*; yours will describe something else.
+The case-study prompt is published as-is: [`prompt.txt`](../case-study/Stylized_Houses_Concepts_LoRA/Captioning_Prompt.txt). Read it as a reference, not a template to copy blindly — its rules describe *architecture*; yours will describe something else.
 
 ### Create the script
 
