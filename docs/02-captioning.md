@@ -2,7 +2,7 @@
 
 **We caption with an open vision-language model: [Qwen3-VL 32B Instruct](https://ollama.com/library/qwen3-vl:32b-instruct-q4_K_M), GGUF `q4_K_M`, served locally by Ollama.** No cloud, no uploads — your references never leave the machine (studio NDAs). ~21 GB download; fits a 24 GB GPU. *GGUF* is Ollama's model format, *q4_K_M* a 4-bit quantization ([glossary](glossary.md)).
 
-The model writes **drafts**, not finished captions: you rewrite them into your controlled vocabulary, keep the trigger in every line, and name what must not bake into the style — the rules from [chapter 1](01-dataset-curation.md).
+In this case study the model wrote the **finished captions in a single pass** — they were taken as-is. On a large dataset that is exactly the goal: encode the rules from [chapter 1](01-dataset-curation.md) in the prompt so the vision model produces the final caption itself, trigger phrase included, rather than leaving you thousands of lines to fix by hand.
 
 **Needs:** Debian/Ubuntu + NVIDIA GPU (24 GB here; [smaller quants](https://ollama.com/library/qwen3-vl/tags) for smaller cards), `curl`/`wget`/`zstd`, conda or venv, Ollama **0.12.7+**. No CUDA toolkit — Ollama ships its own, only the driver. **Close ComfyUI if it shares the card.**
 
