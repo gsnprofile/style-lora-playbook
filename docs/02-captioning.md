@@ -119,7 +119,7 @@ Design details worth keeping:
 - [ ] `serve` in terminal 1; `api/tags` answers in terminal 2; model in `list`
 - [ ] text + vision smoke tests pass
 - [ ] `ollama stop` frees the GPU before ComfyUI
-- [ ] drafts rewritten into the controlled vocabulary — never used raw
+- [ ] spot-check the output: vocabulary consistent, trigger in every caption
 
 Your dataset is ready — every image has its caption, and the decisions that matter most are already made. Time to train.
 
