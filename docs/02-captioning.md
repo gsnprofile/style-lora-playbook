@@ -90,7 +90,7 @@ The case-study prompt is published as-is: [`prompt.txt`](../case-study/Stylized_
 
 ### Create the script
 
-Put a `captioner.py` next to your prompt — the case-study version is [`captioner.py`](../case-study/Stylized_Houses_Concepts_LoRA/Captioner.py). It walks a folder, sends each image with the prompt through the Python client, and writes a same-named `.txt` beside every image — the layout ai-toolkit expects.
+Put a `captioner.py` next to your prompt — the case-study version is [`captioning/captioner.py`](../case-study/ch1b3-arch/captioning/captioner.py). It walks a folder, sends each image with the prompt through the Python client, and writes a `.txt` beside every image. The caption must be named **exactly like its image** (`house_001.jpg` → `house_001.txt`) — ai-toolkit pairs them by filename, and the script handles this for you.
 
 ```bash
 conda activate ollama
@@ -119,6 +119,7 @@ Design details worth keeping:
 - [ ] `serve` in terminal 1; `api/tags` answers in terminal 2; model in `list`
 - [ ] text + vision smoke tests pass
 - [ ] `ollama stop` frees the GPU before ComfyUI
+- [ ] every `.txt` named exactly like its image (`house_001.jpg` → `house_001.txt`)
 - [ ] spot-check the output: vocabulary consistent, trigger in every caption
 
 Your dataset is ready — every image has its caption, and the decisions that matter most are already made. Time to train.
