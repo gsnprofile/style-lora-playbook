@@ -1,0 +1,105 @@
+---
+job: "extension"
+config:
+  name: "arch_concepts_k2_v1"
+  process:
+    - type: "diffusion_trainer"
+      training_folder: "/opt/ostris_ai_toolkit/output"
+      device: "cuda"
+      trigger_word: null
+      performance_log_every: 10
+      network:
+        type: "lokr"
+        linear: 64
+        linear_alpha: 64
+        lokr_factor: 8
+        lokr_full_rank: true
+        network_kwargs:
+          ignore_if_contains: []
+      save:
+        dtype: "bf16"
+        save_every: 250
+        max_step_saves_to_keep: 16
+        save_format: "diffusers"
+        push_to_hub: false
+      datasets:
+        - folder_path: "datasets/arch_concepts"
+          caption_ext: "txt"
+          caption_dropout_rate: 0.05
+          cache_latents_to_disk: true
+          cache_text_embeddings: true
+          num_workers: 4
+          prefetch_factor: 4
+          pin_memory: true
+          is_reg: false
+          network_weight: 1
+          resolution:
+            - 1024
+          num_repeats: 1
+      train:
+        batch_size: 2
+        steps: 3500
+        gradient_accumulation: 2
+        train_unet: true
+        train_text_encoder: false
+        gradient_checkpointing: true
+        noise_scheduler: "flowmatch"
+        optimizer: "adamw"
+        timestep_type: "linear"
+        content_or_style: "content"
+        optimizer_params:
+          weight_decay: 0.0001
+        lr: 0.00005
+        cache_text_embeddings: true
+        unload_text_encoder: true
+        max_grad_norm: 1.0
+        blank_prompt_preservation: false
+        ema_config:
+          use_ema: true
+          ema_decay: 0.99
+        skip_first_sample: true
+        force_first_sample: false
+        disable_sampling: false
+        dtype: "bf16"
+        loss_type: "mse"
+        lr_scheduler: "cosine"
+      logging:
+        log_every: 10
+        use_ui_logger: true
+      model:
+        name_or_path: "krea/Krea-2-Raw"
+        quantize: false
+        qtype: "qfloat8"
+        quantize_te: false
+        qtype_te: "qfloat8"
+        arch: "krea2"
+        low_vram: false
+        layer_offloading: false
+        layer_offloading_text_encoder_percent: 0.5
+        layer_offloading_transformer_percent: 0.5
+        compile: true
+        block_compile: true
+        compile_mode: "default"
+        compile_dynamic: true
+        compile_fullgraph: false
+      sample:
+        sampler: "flowmatch"
+        sample_every: 250
+        width: 1024
+        height: 1024
+        neg: ""
+        samples:
+          - prompt: "A whimsical round stone cottage with blue timber accents, in style of CH1B3"
+          - prompt: "A multi-level timber-framed settlement with arched stone bridges, in style of CH1B3"
+          - prompt: "East Asian multi-tiered settlement, three levels with cascading roofs, in style of CH1B3"
+          - prompt: "East Asian-inspired multi-level pavilion complex, tiered roofs with upturned eaves, in style of CH1B3"
+          - prompt: "A pink-flowered adobe-style cottage with rounded arches, in style of CH1B3"
+        seed: 42
+        walk_seed: false
+        guidance_scale: 4
+        sample_steps: 50
+      meta:
+        name: "Architectural Concepts LoRA"
+        version: "1.0"
+      sqlite_db_path: "./aitk_db.db"
+
