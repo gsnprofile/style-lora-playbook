@@ -1,7 +1,7 @@
 ---
 job: "extension"
 config:
-  name: "arch_concepts_k2_v1"
+  name: "your_lora_name_k2_v001"
   process:
     - type: "diffusion_trainer"
       training_folder: "/opt/ostris_ai_toolkit/output"
