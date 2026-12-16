@@ -7,7 +7,7 @@ The complete config for this run: [`ch1b3_krea2_raw.yaml`](../case-study/ch1b3-a
 ## 1 · Use a low learning rate
 
 ```yaml
-lr: 0.00001   # 1e-5
+lr: 0.00005   # 5e-5
 ```
 
 Style is a nuance, not a new concept. A low LR moves the weights gently and keeps the base model's knowledge intact; a high one burns the style in faster but deforms structure and overfits sooner. If the style is not arriving, add steps before you add LR.
