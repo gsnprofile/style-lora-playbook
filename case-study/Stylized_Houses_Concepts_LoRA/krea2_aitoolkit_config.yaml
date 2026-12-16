@@ -99,7 +99,7 @@ config:
         guidance_scale: 4
         sample_steps: 50
       meta:
-        name: "Architectural Concepts LoRA"
+        name: "Stylized Houses Concepts LoRA"
         version: "1.0"
       sqlite_db_path: "./aitk_db.db"
 
