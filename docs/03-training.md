@@ -105,7 +105,7 @@ Lay the samples out as a strip (one prompt per row, checkpoints as columns) and 
 
 - [ ] Low LR; add steps before adding LR
 - [ ] Effective batch = batch × accumulation, computed consciously
-- [ ] Raw base, no training adapter
+- [ ] Krea2 Raw base, no training adapter
 - [ ] `content_or_style` matches your dataset: concepts vs. mixed-object style
 - [ ] `trigger_word: null` because captions already carry it
 - [ ] Text encoder frozen; embeddings cached and TE unloaded
