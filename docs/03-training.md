@@ -1,6 +1,6 @@
 # 3 · Training
 
-The complete config for this run: [`ch1b3_krea2_raw.yaml`](../case-study/Stylized_Houses_Concepts_LoRA/krea2_aitoolkit_config.yaml). This chapter walks through the parameters that matter, in the order you should think about them.
+The complete config for this run: [`krea2_aitoolkit_config.yaml`](../case-study/Stylized_Houses_Concepts_LoRA/krea2_aitoolkit_config.yaml). This chapter walks through the parameters that matter, in the order you should think about them.
 
 **Hardware:** a single NVIDIA H100 (80 GB). **Adapter:** LoKr (`network.type: lokr`) — a Kronecker-factorized relative of LoRA; the method is the same, only the `network` block differs.
 
