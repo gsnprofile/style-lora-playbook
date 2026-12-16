@@ -97,7 +97,7 @@ sample_every: 250   # = save_every
 
 ## 10 · Which checkpoints were actually good
 
-The run was 3,500 steps. The usable adapters came at **1500, 2250 and 2500** — not at the end.
+The run consisted of 3,500 steps and lasted 6 hours on a single H100 GPU. The usable adapters came at **1500, 2250 and 2500** — not at the end.
 
 Lay the samples out as a strip (one prompt per row, checkpoints as columns) and pick the last one before the style starts to burn in. The final save is not automatically the best one.
 
