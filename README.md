@@ -56,7 +56,7 @@ see [Rights & ethics](#rights--ethics). What you get instead are reusable artifa
 
 | Artifact | What it gives you |
 |---|---|
-| [Training config](case-study/ch1b3-arch/config/ch1b3_krea2_raw.yaml) | a proven starting point for your own run |
+| [Training config](case-study/Stylized_Houses_Concepts_LoRA/krea2_config.yaml) | a proven starting point for your own run |
 | [ComfyUI workflow](case-study/ch1b3-arch/workflow/ch1b3_comfyui.json) | a template — plug in your own LoRA |
 | [Caption examples](case-study/Stylized_Houses_Concepts_LoRA/Dataset_Captions.txt) | the vocabulary design, as text |
 | [Prompts + seeds](case-study/ch1b3-arch/prompts.md) | how the header image was produced |
@@ -64,7 +64,7 @@ see [Rights & ethics](#rights--ethics). What you get instead are reusable artifa
 ## How to use this playbook
 
 1. Read [ch.1](docs/01-dataset-curation.md)–[ch.2](docs/02-captioning.md): curate and caption material **you own or have licensed**
-2. Adapt the [config](case-study/ch1b3-arch/config/ch1b3_krea2_raw.yaml) to your dataset — ch.3 tells you which parameters matter
+2. Adapt the [config](case-study/Stylized_Houses_Concepts_LoRA/krea2_config.yaml) to your dataset — ch.3 tells you which parameters matter
 3. Train, then pick a checkpoint with the fixed-seed tests from [ch.4](docs/04-inference.md).
 4. Load the [workflow template](case-study/ch1b3-arch/workflow/ch1b3_comfyui.json), plug in your LoRA: generate → paintover
 
