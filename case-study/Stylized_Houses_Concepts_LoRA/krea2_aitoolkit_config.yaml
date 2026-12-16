@@ -23,7 +23,7 @@ config:
         save_format: "diffusers"
         push_to_hub: false
       datasets:
-        - folder_path: "datasets/arch_concepts"
+        - folder_path: "datasets/your_dataset_folder"
           caption_ext: "txt"
           caption_dropout_rate: 0.05
           cache_latents_to_disk: true
