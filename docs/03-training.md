@@ -114,4 +114,4 @@ Lay the samples out as a strip (one prompt per row, checkpoints as columns) and 
 
 ---
 
-**Next:** [4 · Inference](04-inference.md) — the ComfyUI workflow, node by node.
+**Next:** [4 · Inference](04-inference.md) — the ComfyUI workflow, images generation
