@@ -1,6 +1,6 @@
 # 3 · Training
 
-The complete config for this run: [`krea2_config.yaml`](../case-study/Stylized_Houses_Concepts_LoRA/krea2_aitoolkit_config.yaml). This chapter walks through the parameters that matter, in the order you should think about them. Training runs on [ostris/ai-toolkit](https://github.com/ostris/ai-toolkit) — an open-source trainer with Krea 2 support out of the box, where a single YAML file describes the whole run.
+The complete config for this run: [`krea2_config.yaml`](../case-study/Stylized_Houses_Concepts_LoRA/krea2_config.yaml). This chapter walks through the parameters that matter, in the order you should think about them. Training runs on [ostris/ai-toolkit](https://github.com/ostris/ai-toolkit) — an open-source trainer with Krea 2 support out of the box, where a single YAML file describes the whole run.
 
 **Hardware:** a single NVIDIA H100 (80 GB). **Adapter:** LoKr (`network.type: lokr`) — a Kronecker-factorized relative of LoRA; the method is the same, only the `network` block differs.
 
