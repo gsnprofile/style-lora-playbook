@@ -111,7 +111,6 @@ Lay the samples out as a strip (one prompt per row, checkpoints as columns) and 
 - [ ] Text encoder frozen; embeddings cached and TE unloaded
 - [ ] Memory flags match your GPU (inert `qtype` values understood)
 - [ ] Fixed seed, `sample_every` = `save_every`
-- [ ] Checkpoint chosen from the sample strip — not the last save
 
 ---
 
