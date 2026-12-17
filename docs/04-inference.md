@@ -39,13 +39,13 @@ If the combined file is larger than your LLM's context, feed a representative sa
 
 ## The workflow
 
-https://github.com/user-attachments/assets/a1f65949-342c-423b-a8e6-bb2097548ce1
-
 The complete workflow: [`ch1b3_comfyui.json`](../case-study/ch1b3-arch/workflow/ch1b3_comfyui.json)
 
 - Load it in ComfyUI — drag the `.json` onto the canvas (or **Load**), and let ComfyUI-Manager install any missing nodes.
 - It is built for **Krea 2 Raw** with noise injection, sized to run on a 24 GB card.
 - Point the LoRA loader at your trained adapter, paste the prompt from the step above, and queue.
+
+https://github.com/user-attachments/assets/a1f65949-342c-423b-a8e6-bb2097548ce1
 
 ## The breath test
 
