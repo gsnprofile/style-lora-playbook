@@ -4,38 +4,7 @@ Generation happens in ComfyUI. But before you open it, build the prompt — from
 
 ## Build the prompt from your captions
 
-The LoRA speaks the vocabulary of its captions, so the strongest prompts are not invented from scratch — they are composed from that same vocabulary.
-
-1. Combine every caption into one file:
-
-```bash
-cd datasets/arch_concepts
-cat *.txt > all_captions.txt
-```
-
-2. Load the file into a strong text LLM — **Qwen4-Max**, for example — and ask it to write a prompt for your subject using this vocabulary. A starting meta-prompt:
-
-```text
-Below are captions from a single-style dataset. They define the visual
-vocabulary of that style.
-
-Write ONE caption for this subject: <YOUR SUBJECT>
-
-Rules:
-- Use only the vocabulary and sentence patterns present in the captions.
-- Describe only what is in the frame.
-- Do not name or describe the style itself.
-- End with "in style of CH1B3".
-
-Captions:
-<paste all_captions.txt>
-```
-
-3. The LLM returns a prompt written in the LoRA's own language. That is what you paste into the workflow.
-
-> Why this works: the trigger and the repeated phrases are what the training bound to the style ([ch. 1](01-dataset-curation.md), [ch. 2](02-captioning.md)). A prompt built from those same words activates exactly those associations; a free-form prompt drifts, a vocabulary-built prompt lands.
-
-If the combined file is larger than your LLM's context, feed a representative sample instead — a few hundred captions already carry the vocabulary.
+The LoRA speaks the vocabulary of its captions, so the strongest prompts are not invented from scratch — they are composed from that same vocabulary. Combine every caption into one file (`cat *.txt > all_captions.txt` in your dataset folder), load it into a strong text LLM — **Qwen4-Max**, for example — and ask it to write one caption for your subject using only the vocabulary and sentence patterns present in that file: describe only what is in the frame, never name the style, and end with `in style of CH1B3`. What comes back is a prompt written in the LoRA's own language — paste it into the workflow. It works because the trigger and the repeated phrases are what the training bound to the style ([ch. 1](01-dataset-curation.md), [ch. 2](02-captioning.md)): a free-form prompt drifts, a vocabulary-built prompt lands. If the combined file exceeds your LLM's context, feed a representative sample instead — a few hundred captions already carry the vocabulary.
 
 ## The workflow
 
