@@ -27,8 +27,7 @@ that must stay consistent — across shots, episodes, artists and iterations.
 This guide shows how to capture that style in a LoRA and reproduce it at
 production quality, under your art direction.
 
-No ML background required. Every term is explained in plain language for artists
-([glossary](docs/glossary.md)), every step is demonstrated on a real project —
+No ML background required. Every term is explained in plain language, every step is demonstrated on a real project —
 **training a LoRA for stylized house concepts**.
 
 ## The method
