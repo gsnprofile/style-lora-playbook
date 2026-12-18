@@ -12,7 +12,7 @@ What comes back is a prompt written in the LoRA's own language — paste it into
 
 The complete workflow: [`ch1b3_comfyui.json`](../case-study/ch1b3-arch/workflow/ch1b3_comfyui.json)
 
-- Load it in ComfyUI — drag the `.json` onto the canvas (or **Load**). Three custom node packs are required — noise control, RTX finishing and the self-refining sampler — see [workflow_custom_nodes](../case-study/Stylized_Houses_Concept_LoRA/workflow_custom_nodes.md).
+- Load it in ComfyUI — drag the `.json` onto the canvas (or **Load**). Three custom node packs are required — noise control, RTX finishing and the self-refining sampler — see [workflow_custom_nodes](../case-study/Stylized_Houses_Concepts_LoRA/workflow_custom_nodes.md).
 - It is built for **Krea 2 Raw** with noise injection, sized to run on a 24 GB card.
 - Point the LoRA loader at your trained adapter, paste the prompt from the step above, and queue.
 
