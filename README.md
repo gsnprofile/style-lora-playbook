@@ -5,7 +5,7 @@
 **Preserve a visual style. Replicate it faithfully.**
 A practical LoRA training method for working 2D artists — concept art, matte painting, illustration.
 
-[![Docs: CC BY 4.0](https://img.shields.io/badge/docs-CC%20BY%204.0-blue)](LICENSE)
+[![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-blue)](https://creativecommons.org/licenses/by/4.0/)
 [![Trainer](https://img.shields.io/badge/trainer-ostris%2Fai--toolkit-orange)](https://github.com/ostris/ai-toolkit)
 [![Release: method only](https://img.shields.io/badge/release-method%20only%20%C2%B7%20no%20weights-lightgrey)](#rights--ethics)
 
