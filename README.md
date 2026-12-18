@@ -66,7 +66,7 @@ see [Rights & ethics](#rights--ethics). What you get instead are reusable artifa
 1. Read [ch.1](docs/01-dataset-curation.md)–[ch.2](docs/02-captioning.md): curate and caption material **you own or have licensed**
 2. Adapt the [config](case-study/Stylized_Houses_Concepts_LoRA/krea2_config.yaml) to your dataset — ch.3 tells you which parameters matter
 3. Train, then pick a checkpoint with the fixed-seed tests from [ch.4](docs/04-inference.md).
-4. Load the [workflow template](case-study/ch1b3-arch/workflow/ch1b3_comfyui.json), plug in your LoRA: generate → paintover
+4. Load the [workflow template](case-study/Stylized_Houses_Concepts_LoRA/ComfyUI_Workflow.json), plug in your LoRA: generate → paintover
 
 ## What this guide is not
 
