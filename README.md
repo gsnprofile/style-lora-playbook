@@ -87,7 +87,7 @@ see [Rights & ethics](#rights--ethics). What you get instead are reusable artifa
 | Base model | Krea 2 Raw (the LoRA also works well with Krea 2 Turbo) |
 | Trainer | ostris/ai-toolkit @ `<commit>` |
 | Hardware | NVIDIA H100 (80 GB) — training · RTX 4090 (24 GB) — inference |
-| ComfyUI | `<version>`, custom nodes pinned |
+| ComfyUI | v0.46.0 (18 Nov 2026) |
 
 The exact run is not publicly reproducible — the dataset is not redistributed.
 The config and workflow are provided as templates for your own data.
