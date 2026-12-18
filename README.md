@@ -87,7 +87,7 @@ see [Rights & ethics](#rights--ethics). What you get instead are reusable artifa
 | Base model | Krea 2 Raw (the LoRA also works well with Krea 2 Turbo) |
 | Trainer | [ostris/ai-toolkit](https://github.com/ostris/ai-toolkit) |
 | Hardware | NVIDIA H100 (80 GB) — training · RTX 4090 (24 GB) — inference |
-| ComfyUI | v0.46.0 (18 Nov 2026) |
+| ComfyUI | v0.46.0 (18 Nov 2026), three custom node packs — see [workflow_custom_nodes.md](case-study/Stylized_Houses_Concepts_LoRA/workflow_custom_nodes.md) |
 
 The exact run is not publicly reproducible — the dataset is not redistributed.
 The config and workflow are provided as templates for your own data.
