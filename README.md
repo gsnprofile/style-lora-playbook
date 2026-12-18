@@ -94,7 +94,7 @@ The config and workflow are provided as templates for your own data.
 
 ## License
 
-- Guide, images, configs, workflows: [CC BY 4.0](LICENSE)
+- Guide, images, configs, workflows: CC BY 4.0
 - No model weights or dataset images are distributed by the author
 
 ## Citation
@@ -110,4 +110,4 @@ The config and workflow are provided as templates for your own data.
 
 ## Acknowledgements
 
-[ostris/ai-toolkit](https://github.com/ostris/ai-toolkit) · [ComfyUI](https://github.com/comfyanonymous/ComfyUI) · [Krea](https://huggingface.co/krea) · [Alvdansen — LoRA training & captioning guides](https://huggingface.co/alvdansen)
+[ostris/ai-toolkit](https://github.com/ostris/ai-toolkit) · [ComfyUI](https://github.com/comfyanonymous/ComfyUI) · [Krea](https://huggingface.co/krea) · [Alvdansen Labs — LoRA training & captioning guides](https://huggingface.co/alvdansen)
