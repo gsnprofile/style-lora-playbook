@@ -56,7 +56,7 @@ see [Rights & ethics](#rights--ethics). What you get instead are reusable artifa
 | Artifact | What it gives you |
 |---|---|
 | [Training config](case-study/Stylized_Houses_Concepts_LoRA/krea2_config.yaml) | a proven starting point for your own run |
-| [ComfyUI workflow](case-study/ch1b3-arch/workflow/ch1b3_comfyui.json) | a template — plug in your own LoRA |
+| [ComfyUI workflow](case-study/Stylized_Houses_Concepts_LoRA/ComfyUI_Workflow.json) | a template — plug in your own LoRA |
 | [Caption examples](case-study/Stylized_Houses_Concepts_LoRA/Dataset_Captions.txt) | the vocabulary design, as text |
 | [Captioning Prompt](case-study/Stylized_Houses_Concepts_LoRA/Captioning_Prompt.txt) | Your art direction, written as instructions. |
 
