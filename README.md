@@ -94,7 +94,7 @@ The config and workflow are provided as templates for your own data.
 
 ## License
 
-- Guide, images, configs, workflows: CC BY 4.0
+- Guide, images, configs, workflows: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - No model weights or dataset images are distributed by the author
 
 ## Citation
