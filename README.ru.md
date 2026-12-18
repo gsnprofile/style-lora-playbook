@@ -103,4 +103,4 @@ ML-бэкграунд не нужен. Каждый термин объяснё�
 
 ## Благодарности
 
-[ostris/ai-toolkit](https://github.com/ostris/ai-toolkit) · [ComfyUI](https://github.com/comfyanonymous/ComfyUI) · [Krea](https://huggingface.co/krea) · [Alvdansen Labs — руководства по тренировке LoRA и капшенингу](https://huggingface.co/alvdansen)
+[ostris/ai-toolkit](https://github.com/ostris/ai-toolkit) · [ComfyUI](https://github.com/comfyanonymous/ComfyUI) · [Krea](https://huggingface.co/krea) · [Alvdansen Labs — LoRA training & captioning guides](https://huggingface.co/alvdansen)
